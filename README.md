@@ -53,9 +53,12 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Stories | Get article search |
+<details>
+<summary><b>Stories</b> (1 operations)</summary>
+
+- Get Article Search
+
+</details>
 
 ---
 

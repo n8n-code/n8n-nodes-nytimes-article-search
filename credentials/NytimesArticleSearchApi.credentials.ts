@@ -8,7 +8,7 @@ import type {
 export class NytimesArticleSearchApi implements ICredentialType {
 	name = 'N8nDevNytimesArticleSearchApi';
 
-	displayName = 'nytimes-article-search API';
+	displayName = 'Nytimes Article Search API';
 
 	icon: Icon = { light: 'file:../nodes/NytimesArticleSearch/nytimes-article-search.png', dark: 'file:../nodes/NytimesArticleSearch/nytimes-article-search.dark.png' };
 
@@ -22,7 +22,7 @@ export class NytimesArticleSearchApi implements ICredentialType {
 			default: 'http://api.nytimes.com/svc/search/v2',
 			required: true,
 			placeholder: 'http://api.nytimes.com/svc/search/v2',
-			description: 'The base URL of your nytimes-article-search API server',
+			description: 'The base URL of your Nytimes Article Search API server',
 		},
 		{
 			displayName: 'API Key',

@@ -15,8 +15,8 @@ export const storiesDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Articlesearch Json",
-					"value": "GET Articlesearch Json",
+					"name": "GET Articlesearch JSON",
+					"value": "GET Articlesearch JSON",
 					"action": "Article Search",
 					"description": "Article Search requests use the following URI structure:\n",
 					"routing": {
@@ -43,7 +43,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -68,7 +68,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -93,7 +93,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -118,7 +118,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -143,7 +143,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -178,7 +178,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -203,7 +203,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -228,7 +228,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -253,7 +253,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -278,7 +278,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
@@ -303,13 +303,13 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -329,7 +329,7 @@ export const storiesDescription: INodeProperties[] = [
 						"Stories"
 					],
 					"operation": [
-						"GET Articlesearch Json"
+						"GET Articlesearch JSON"
 					]
 				}
 			}

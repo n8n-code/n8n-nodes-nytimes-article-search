@@ -3,14 +3,14 @@ import { storiesDescription } from './resources/stories';
 
 export class NytimesArticleSearch implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nytimes-article-search',
+		displayName: 'Nytimes Article Search',
 		name: 'N8nDevNytimesArticleSearch',
 		icon: { light: 'file:./nytimes-article-search.png', dark: 'file:./nytimes-article-search.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'With the Article Search API, you can search New York Times articles from Sept. 18, 1851 to today, retrieving headlines, abstracts, lead paragraphs, links to associated multimedia and other article ..',
-		defaults: { name: 'nytimes-article-search' },
+		defaults: { name: 'Nytimes Article Search' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

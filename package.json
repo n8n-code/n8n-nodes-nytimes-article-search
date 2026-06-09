@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-nytimes-article-search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "With the Article Search API, you can search New York Times articles from Sept. 18, 1851 to today, retrieving headlines, abstracts, lead paragraphs, links to associated multimedia and other article ..",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-nytimes-article-search",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "nytimes-article-search"
